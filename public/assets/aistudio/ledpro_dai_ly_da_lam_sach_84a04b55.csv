@@ -1,0 +1,489 @@
+﻿dealer_code,name,contact_name,phone,address,province,region,branches
+DL0001,2T Auto,Anh Tiến,0971114279,"176 Phạm Ngọc Thạch, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,3
+DL0002,Decal Bình Dương,Anh Dũng,0399767905,"139 QL13, Phường Thuận Giao, Thành phố Thuận Giao, Bình Dương",Bình Dương,Nam,1
+DL0003,Hoàng Nam Auto,,0335558383,"18 Đường 122, Ấp 6A, Xã Tân Thạnh Đông, Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0004,Auto 48 Bình Dương,Anh Toán,0975554786,"118 Thích Quảng Đức, Phường Chính Nghĩa, Thành phố Thủ Dâu Một, Bình Dương",Bình Dương,Nam,3
+DL0005,Bro Auto KDC Trung Sơn,,0971069779,"Số 3 Đường 1A, KDC Trung Sơn, Xã Bình Chánh, Huyện Bình Chánh, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0006,Helioz,Anh Thủy,0934371747,"165 Đường Liên Phường, Phường Phước Long B, Thành phố Thủ Đức, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0007,Tk Tuning,,0358950190,"383 Nguyễn Xí, P13, Bình Thạnh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0008,Phước Lộc Auto,,0948669099,"P2 Căn 17/18 Đường 3/2, KĐT Phú Cường, Phường An Hòa, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0009,V77 Auto Bà Rịa,,0908381800,"77 Cách Mạng Tháng Tám, Phường Long Hưng, Thành phố Bà Rịa, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0010,Vương Auto Xuân Lộc,,0707070917,"Kim Mạnh Hùng Xuân Lộc, Xã Xuân Trường, Huyện Xuân Lộc, Đồng Nai",Đồng Nai,Nam,1
+DL0011,Procar 268 Bà Rịa,,0935345672,"324 Nguyễn Văn Linh, Phường Phước Nguyên, Thành phố Bà Rịa, Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0012,Buffalo Auto,Chị Sương,0769999077,"292 Trịnh Đình Trọng, Phường Hòa Thạnh, Quận Tân Phú, HCM",TP. Hồ Chí Minh,Nam,2
+DL0013,86 Car Care Lagi,Anh Tú,0938614506,"452A Tôn Đức Thắng, Xã Tân Phước, Thị Xã Lagi, Bình Thuận",Bình Thuận,Trung,1
+DL0014,Mmk Xuyên Mộc,,0912333165,"179 Huỳnh Minh Tịnh, Thị Trấn Phước Bửu, Huyện Xuyên Mộc, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0015,72 Auto Xuyên Mộc,,0947423435,"1983 Điện Biên Phủ, Thị Trấn Phước Bửu, Huyện Xuyên Mộc, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0016,Ngô Trung Auto,,0932191917,"73 Đình Phong Phú, Phường Tăng Nhơn Phú B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0017,Store Detailing Thuận An,,0969578579,"81D/1 Đ. 22 Tháng 12, Khu Phố 1A, Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0018,Nội Thất Ô Tô Sài Gòn KDC Trung Sơn,,0389238886,"Số 3 Đường 1A, KDC Trung Sơn, Xã Bình Chánh, Huyện Bình Chánh, TP.HCM",TP. Hồ Chí Minh,Nam,2
+DL0019,Auto 168,Anh Công,0978824225,"52 Huỳnh Văn Cù, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0020,Hicar Detailing Thủ Đức 1,Anh Kiên,0981346927,"16-18 Đường Số 2 KDC Areco, Phường Linh Tây, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0021,Tân Phú Auto - Đồng Nai,Anh Thương,0374898123,"1211 Ấp Ngọc Lâm 3, Xã Phú Xuân, Huyện Tân Phú, Đồng Nai",Đồng Nai,Nam,1
+DL0022,Gara Thái Vũng Tàu,,0937747572,"597 Nguyễn An Ninh, Phường Nguyễn An Ninh, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,2
+DL0023,Nội Thất Ô Tô Thanh Tâm,,0935775868,"215 Nguyễn Tất Thành, Phường 2, Thành phố Tuy Hòa, Phú Yên",Phú Yên,Trung,1
+DL0024,Đức Anh Auto,,0367361260,"33-35 Nguyễn Ngọc Bích, KDC Hưng Phú, Phường Hưng Phú, Quận Cái Răng, Cần Thơ",Cần Thơ,Nam,2
+DL0025,Nt Auto Tân Phú,,0908135331,"23/32 Nguyễn Hữu Tiến, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0026,Thành Phong Auto Bình Tân,Anh Phong,0975512358,"401 Đường Số 7, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0027,Minh Phát Auto,Anh Minh,0988226454,"35 Giải Phóng, Phường Tân Lợi, Thành phố Buôn Ma Thuột, Đaklak",Đắk Lắk,Trung,2
+DL0028,Ck Auto Bình Tân,,0931468298,"537 An Dương Vương, Phường An Lạc A, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0029,Gia Định Auto,,0976788187,"815 Phan Văn Trị, Phường 7, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0030,Tuấn Lực Auto,,0374609203,"Đường D6, KDC Châu Thới, Phường Bình An, Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0031,Tiến Phát Bến Cát,,0926123779,"Lô 291 Kp2 Mỹ Phước, Phường Mỹ Phước, Thị Xã Bến Cát, Bình Dương",Bình Dương,Nam,1
+DL0032,Lux Auto Thủ Dầu 1,,0934425262,"1 Đường Phú Lợi, Phường Phú Lợi. Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,2
+DL0033,Gara Hayota,,0339744470,"77 Đường Số 12, Ấp 2, KDC Bình Hưng, Huyện Bình Chánh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0034,Hậu Auto,,0879575850,"Hẻm 43/39/9 Vườn Lài, Phường An Phú Đông, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0035,Minh Quân Car Care,,0977492268,"7 Phạm Hồng Thái, Phường 10, Thành phố Đà Lạt, Lâm Đồng",Lâm Đồng,Trung,1
+DL0036,Khang Thành Auto,,0903060669,"351 An Dương Vương, Phường 3, Quận 5, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0037,Mạnh Quân Auto Hà Nội,Anh Cường,0973993882,"Lô 5B, Đường Nguyễn Quốc Trị, Khu Đô Thị Nam Trung Yên, Phường Trung Hòa, Quận Cầu Giấy, Hn",Hà Nội,Bắc,1
+DL0038,Việt Tín Auto,Anh Việt,0903307298,"80 Nguyễn Văn Lượng, Phường 17, Quận Gò Vấp, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0039,Xanh Auto,,0766721357,"314 Đường 30/4, Phường Mỹ Phước, Thị Xã Bến Cát, Bình Dương",Bình Dương,Nam,1
+DL0040,Ktt Car Tân Phú,,0798888373,"158 Nguyễn Hữu Tiến, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0041,Anh Minh Độ Xe Vũng Tàu,,0398865687,"855/C1 Bình Giã, Phường 8, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0042,Onzca,Anh Hoàng,0902083788,"Căn P535, Số 78, Đường 36, KDC Vạn Phúc, Phường Hiệp Bình Phước, Tp. Thủ Đức, TP.HCM",TP. Hồ Chí Minh,Nam,2
+DL0043,Hạnh Phúc Auto Car Care,,0941708386,"Dt741 Thị Trấn Phước Vĩnh, Thị Trấn Phước Vĩnh, Huyện Phú Giáo, Bình Dương",Bình Dương,Nam,1
+DL0044,Bảo Ngọc Auto Đồng Nai,,0767822279,"Quốc Lộ 20, Xã Phú Cường, Huyện Định Quán, Đồng Nai",Đồng Nai,Nam,1
+DL0045,Phú Thịnh Auto,,0888880979,"414/5 Tân Kì Tân Quý, Phường Sơn Kỳ, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0046,Đại Hùng Auto,965478579,0965478579,"13A Đường Nguyễn Huệ, Phường Tân Xuân, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0047,Pro Wrap,,0947861768,"07 Nguyễn Văn Linh, Phường Tân Phú, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0048,Anh Tâm Vạn Ninh,,0899969796,"Đường 2/9, Thôn Tây, Xã Vạn Phước, Huyện Vạn Ninh, Khánh Hòa",Khánh Hòa,Trung,1
+DL0049,Long Auto Bình Chánh,,0903083576,"Số 2, KDC Phi Long, Xã Bình Hưng, Huyện Bình Chánh, TP.HCM",TP. Hồ Chí Minh,Nam,2
+DL0050,Auto Cnc,,0911739697,"787 Dt741 Bù Nho, Xã Bù Nho, Huyện Phú Riềng, Bình Phước",Bình Phước,Nam,1
+DL0051,Titi Auto Care,924712999,0924712999,"129 Phan Chu Trinh, Phường 12, Quận Bình Thạnh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0052,Ak Auto Center,Chị Trinh,0903898684,"678 Trường Chinh, Phường 15, Quận Tân Bình, HCM",TP. Hồ Chí Minh,Nam,2
+DL0053,Thế Hệ Mới Detailing,Anh Thiên,0968045065,"171 Phan Chu Trinh, Xã Lộc Thái, Huyện Lộc Ninh, Bình Phước",Bình Phước,Nam,1
+DL0054,Đức Sang Auto,,0933004492,"20B/1 Dt743 Khu Phố 1A, Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0055,Trần Bình Auto Tây Ninh,,0364510007,"215 Âu Cơ, Khu Phố Hiệp An, Phường Hiệp Tân, Thị Xã Hòa Thành, Tây Ninh",Tây Ninh,Nam,1
+DL0056,Tiến Phát Auto,,0938188899,"82 Tân Sơn, Phường 15, Quận Tân Bình, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0057,Nt Ô Tô Quang Nhiệm,,0919766866,"45 Ddt741 Khu Phố 5, Long Phước, Phường Long Phước, Thị Xã Phước Long, Bình Phước",Bình Phước,Nam,2
+DL0058,Hp Car.Vn,,0933997368,"1113 Phạm Văn Đồng, Phường Linh Tây, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0059,Ô Tô Thành Đạt Bà Rịa,,0372385875,"56 Cách Mạng Tháng 8, Phường Long Hương, Vũng Tàu - Thành phố Bà Rịa, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,2
+DL0060,Phương Lâm Auto,,0924444862,"524 Tỉnh Lộ 15, Xã Tân Thạnh Đông, Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0061,Cường Nga Auto Gò Vấp,,0915941399,"543/1 Đ. Phan Văn Trị, Phường 7, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0062,Hicar Detailing Thủ Đức 2,Anh Quang Anh,0356918629,"565 Nguyễn Xiển, Phường Long Thạnh Mỹ, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0063,Phan Bình Auto,,0978423483,"121 Nguyễn Hữu Cảnh, Phường Phú Thọ, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0064,Td Car Store,,0966281991,"A45 Đường 268, Phường Phước Long A, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0065,Lê Quân Auto Nha Trang,,0343499918,"748 Đường 23/10, Xã Vĩnh Thạnh, Thành phố Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0066,Auto 247 Đà Nẵng,Anh Khương,0934999247,"510 Đường 2/9, Phường Hòa Cưởng Nam, Quận Hải Châu, Đà Nẵng",Đà Nẵng,Trung,2
+DL0067,Thái Dương Auto,,0962845678,"275 Trần Phú, Phường Lộc Sơn, Thành phố Bảo Lộc, Lâm Đồng",Lâm Đồng,Trung,1
+DL0068,D2 Car Auto,,0971887966,"51 Trần Thị Năm, Phường Tân Chánh Hiệp, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0069,Thiên Thanh Auto,,0859533759,"57 Đường 30/4 Khu Phố 4, Phường 3, Thành phố Tây Ninh, Tây Ninh",Tây Ninh,Nam,2
+DL0070,Phụng Auto,,0969305686,"933 Quang Trung, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội",Hà Nội,Bắc,1
+DL0071,Nam Anh Auto,,0977949325,"463 Trần Thị Năm, Phường Tân Chánh Hiệp, Quận 12, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0072,Toàn Kiệt Auto,,0383811192,"Khu Phố 3, Phường 9, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0073,Auto 66,,0822660662,"15/5 Đường Số 3, Phường Trường Thọ, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0074,Hoàng Sơn,,0969271194,"Số 44, Đường D6, KDC Châu Thới, Phường Bình An, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0075,Tân Hùng Auto,,0933862829,"283 Trần Bình Trọng, Phường 4, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0076,Anh Long Vũng Tàu,,0777222672,"Hoa Mai Vũng Tàu, Phường 3, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0077,Phước Lợi Auto,,0794373779,"104B Tân Hương, Phường Tân Quý, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0078,Thuận Auto Long An,,0888187718,"89 Hùng Vương, Phường 2, Thành phố Tân An, Long An",Long An,Nam,1
+DL0079,Nội Thất Ô Tô Tiến Dũng,,0972641155,"Võ Văn Tần, Phường Suối Tre, Thành phố Long Khánh, Đồng Nai",Đồng Nai,Nam,1
+DL0080,Bình Auto Long Khánh,,0986107915,"157 Đường 21/4 QL1A, Phường Phú Bình, Thành phố Long Khánh, Đồng Nai",Đồng Nai,Nam,1
+DL0081,Đồ Chơi Xe Hơi 247,,0937776676,"315 Quốc Lộ 1A, Xã Hưng Lộc, Huyện Thống Nhất, Đồng Nai",Đồng Nai,Nam,1
+DL0082,Tấn Nguyễn Auto Q2,,0963077807,"152 Nguyễn Văn Hưởng, Phường Thảo Điền, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0083,Sài Gòn Carcare,,0399552426,"629 Đỗ Xuân Hợp, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0084,Tuấn Anh Auto,,0908370176,"529 An Dương Vương, Phường 08, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0085,Phong Bổn Auto,,0943611505,"14/1 Đại Lộ Bình Dương, Phường Lái Thiêu, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0086,Oto Pro Song Hành,,0912924338,"86 Song Hành, Phường An Phú, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0087,Thắng Auto Vũng Tàu,Anh Thắng,0937192205,"149 Nguyễn Thị Minh Khai, Phường 8, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0088,Sao Việt Auto,,0936720920,"35 Đường Số 13, Phường Hiệp Bình Chánh, TP Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0089,Tâm Minh Pro Auto Care,,0975118779,"Đối Diện Nhà Trẻ 2/9, Tổ Dân Phố 14, Phường Ninh Hiệp, Thị Xã Ninh Hòa, Khánh Hòa",Khánh Hòa,Trung,1
+DL0090,Kcar Auto,,0828499688,"43/6 Vạn Hạnh, Phường 8, TP Đà Lạt",Lâm Đồng,Trung,1
+DL0091,Thiên An Auto,,0907222687,"121F Nguyễn Huệ, Phường 2, Thành phố Vĩnh Long, Vĩnh Long",Vĩnh Long,Nam,1
+DL0092,Nguyễn Vinh Auto,,0978129394,"Ấp 4, Xã An Viễn, Huyện Trảng Bom, Đồng Nai",Đồng Nai,Nam,1
+DL0093,Hoàng Kim Auto,,0903131500,"52-58 Đường Số 1, Phường Bình Trị Đông B, Quận Bình Tân, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0094,Tấn Đạt Auto Quy Nhơn,,0905515339,"Lô 06, Đường Tây Sơn, Khu Phố An Phú, Phường Quang Trung, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0095,Auto 379,,0373867379,"252/58 Phạm Văn Chiêu, Phường 9, Quận Gò Vấp, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0096,Ab Car Care,,0904331331,"202 Đường Gs1 - Khu Phố Đông Hòa, Phường Đông Hòa, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,3
+DL0097,Ô Tô Tuấn Bình Dương,,0909757135,"174 Phạm Ngọc Thạch, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,2
+DL0098,Thiên Kim Detailing Vĩnh Long,,0903903607,"164 Trần Đại Nghĩa, Phường 4, Thành phố Vĩnh Long, Vĩnh Long",Vĩnh Long,Nam,1
+DL0099,Minh Thành Car Care,,0963383384,"165 Phan Chu Trinh, Thị Trấn Lộc Ninh, Huyện Lộc Ninh, Bình Phước",Bình Phước,Nam,1
+DL0100,Tâm Thảo Bình Thuận,,0974821079,"350 Nguyễn Huệ, Thị Trấn Tân Minh, Huyện Hàm Tân, Bình Thuận",Bình Thuận,Trung,1
+DL0101,Brothers Auto,Anh Hiếu,0585158168,"119 Lê Hồng Phong, Phường Phú Lợi, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0102,Mạnh Quân Auto,,0938007857,"456 An Dương Vương, Phường 04, Quận 5, HCM",TP. Hồ Chí Minh,Nam,1
+DL0103,Bk Auto Car,,0961401915,"Số 8 Lô B KDC Tái Định Cư Thủ Thiêm, Phường An Khánh, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0104,Hưng Phát Auto Quy Nhơn,,0914140747,"08 Tây Sơn, Khu Đô Thị An Phú, Phường Quang Trung, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0105,Kt Auto Thủ Đức,,0588881626,"523A Đường Số 1, KDC Gia Hòa, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0106,Mạnh Quân Gò Vấp,,0939144567,"139A Lê Đức Thọ, Phường 5, Quận Gò Vấp, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0107,Auto Th1997,,0942733979,"09 Trần Hưng Đạo, Phường Phú Thủy, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,1
+DL0108,Trường Auto Car,Anh Trường,0938336863,"120 Dương Quang Đông, Phường 5, Quận 8, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0109,Độ Auto,,0944960505,"78B Khu Phố 2, Phường Hưng Long, Thị Xã Chơn Thành, Bình Phước",Bình Phước,Nam,1
+DL0110,Tiến Phát Auto Quận 2,,0903385977,"40 Đường 40, Phường Thảo Điền, Thành Phổ Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0111,Hiệp Auto Tân Phú,Anh Hiệp,0944145355,"313 Lê Trọng Tấn, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0112,389 Workshop Ninh Thuận,,0562796279,"02 Nguyễn Tri Phương Nối Dài, Phường Văn Hải, Thành phố Phan Rang - Tháp Chàm, Ninh Thuận",Ninh Thuận,Trung,1
+DL0113,Trường Phong Auto,,0903878289,"396 An Dương Vương, Phường 04, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0114,Hưng Linh Car,,0902633728,"C11/27 Phạm Hùng Nối Dài, Xã Bình Hưng, Huyện Bình Chánh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0115,Hoàng Dương Auto Phan Thiết,,0911868639,"56 Mậu Thân, Phường Bình Hưng, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,1
+DL0116,Auto Việt Quang,,0979554025,"644 Đại Lộ Bình Dương, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0117,Cường Nga Auto Quận 5,,0903330937,"301-303 An Dương Vương, Phường 3, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0118,Tý Ngọc Thạch,,0935663499,"902 Đường 23/10, Xã Vĩnh Thạnh, Thành phố Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0119,Hải Triều Auto Q2,,0984628760,"80 Vũ Tông Phan, Phường An Phú, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0120,Auto Quốc Thắng,,0975754988,"Ql20 Thôn 1 Xã Lộc An, Huyện Bảo Lâm, Lâm Đồng",Lâm Đồng,Trung,1
+DL0121,Vinh Trần Detailing,,0909945259,"D5-02 Đường Số 10, Phường Vĩnh Quang, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,2
+DL0122,Bảo Nhân Auto,,0933476493,"760 Đường 23/10, Xã Vĩnh Thạnh, Thành phố Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0123,Auto F35,,0901385678,"Lê Duẩn, Xã Long Đức, Huyện Long Thành, Đồng Nai",Đồng Nai,Nam,1
+DL0124,Hp Car Thủ Đức,,,"1113 Phạm Văn Đồng, Phường Linh Tây, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0125,Mđ Car Service,,0946722748,"419 Thái Sanh Hạnh, Phường 9, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0126,Oroking Auto,,0931890999,"412 Thạch Lam, Phường Phú Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0127,Danh Auto Quy Nhơn,,0984931751,"115 Tây Sơn, Phường Ghềnh Ráng, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0128,Quốc Thái Auto,,0937345767,"34 Đặng Trần Côn, Phường 1, Thành phố Bảo Lộc, Lâm Đồng",Lâm Đồng,Trung,1
+DL0129,Nhân Hậu Car Workshop,,0907513365,"915/2 Lê Thị Kỉnh, Ã Phước Kiển, Huyện Nhà Bè, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0130,Auto Trường Tuấn Bình Tân,,0909175927,"193 Tên Lửa, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0131,Hoàng Khải Auto,,0704797852,"206 Mạc Đĩnh Chi, Thành phố Sóc Trăng, Sóc Trăng",Sóc Trăng,Nam,1
+DL0132,Tuấn Nam Painting,,0933076775,"2 Trần Văn Giàu, Phường Cái Khế, Quận Ninh Kiều, Cần Thơ",Cần Thơ,Nam,1
+DL0133,Nội Thất Ô Tô Dầu Giây,,,"Khu A1 C1, Thị Trấn Dầu Giây, Huyện Thống Nhất, Đồng Nai",Đồng Nai,Nam,1
+DL0134,Pt Auto Tân Phú,,0349195137,"499B Kênh Tân Hóa, Phường Hòa Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0135,Tuning Á Âu,,0909888865,"468 Phan Văn Trị, Phường 7, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0136,Tuấn Anh Auto Tân Phú,,0906365265,"35 Chế Lan Viên, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0137,Ae Autowork,,0943530000,"13 Đường Số 7, Phường Hiệp Bình Chánh, Thành phố Thủ Đức, Hổ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0138,Auto Car Dĩ An,,0931776922,"50 - 52 Gs1, Phường Đông Hòa, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,2
+DL0139,Công Tú,,0902127979,"1/67 Đường Thuận Giao 01, Phường Thuận Giao, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0140,Nt Ô Tô Hùng Dũng Biên Hòa,,0822666368,"724B Ấp Ngũ Phúc, Xã Hố Nai 3, Huyện Trảng Bom, Đồng Nai",Đồng Nai,Nam,1
+DL0141,Hòa Phát Car Care,,0378577857,"185/69 Trần Hưng Đạo, Phường Đông Hòa, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0142,4.0 For Car,,0973505302,"Dt824 Khu Phố 5, Thị Trấn Đức Hòa, Huyện Đức Hòa, Long An",Long An,Nam,1
+DL0143,Nhã Tường Auto,,0903707670,"240-242 Hoàng Sa, Phường 6, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0144,Pro Care Tân Phú,Anh Diễn,0932192118,"167 Bờ Bao Tân Thắng, Phường Sơn Kỳ, Quận Tân Phú, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0145,Ngọc Quang Auto,,0971736562,"483C Đường Bĩnh Mỹ, Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0146,69 Auto Pro Cà Mau,,0947916918,"26-28 Tạ An Khương K5, Phường 5, Thành phố Cà Mau",Cà Mau,Nam,1
+DL0147,Sang Trọng Auto,,0948201122,"137 Trương Định, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0148,Phúc Đức Auto,,0916355479,"1980 Võ Văn Kiệt, Phường An Lạc, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0149,Vinh Auto,,0907851799,"190A Trần Bình Trọng, Phường 3, Quận 5, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0150,Bcar Auto Quận 5,,0973122343,"246 Trần Phú, Phường 9, Quận 5, HCM",TP. Hồ Chí Minh,Nam,1
+DL0151,Đạt Điện Bình Phước,,0978941502,"1257 Nguyễn Huệ, Phường Tân Xuân, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0152,Song Phát Auto,098700090,0987300090,"13 Đường 13, Phường Hieeph Bình Chánh, TP Thủ Đức, HCM",TP. Hồ Chí Minh,Nam,1
+DL0153,Garage Mr Râu,,0941505579,"62 Nguyễn Thị Kiểu, Phường Hiệp Thành, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0154,Autobis Workshop,,0906920068,"Số 1 Tam Đảo Nối Dài, Phường 14, Quận 10, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0155,Minh Quân Auto Nhà Bè,,0707604604,"Đường A2, Khu A Làng Đại Học, Xã Phước Kiển, Huyện Nhà Bè, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0156,Rambo Auto,,0902398589,"37 Song Hành, Phường Tân Hưng Thuận, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0157,Minh Thịnh Auto Q9,,0333738935,"27 Đường 494, Phường Tăng Nhơn Phú A, Quận 9, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0158,Anh Khôi Auto Quận 7,,0931158198,"10 Trần Trọng Cung, Phường Tân Thuận Đông, Quận 7, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0159,Thành Đạt Auto 2,,0931933369,"409/9 Huỳnh Thị Hai, Phường Tân Chánh Hiệp, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0160,Auto 92,,0393191516,"Số 5, Đường Số 5, KDC Chánh Nghĩa, Phường Chánh Nghĩa, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0161,Tuấn Tài Auto Rạch Giá,,0971131131,"Lô F9 Căn 66-67 Đường 3/2, Phường Vĩnh Lạc, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0162,At Auto Bình Tân,,0902767220,"31 Đường 26/3, Phường Bình Hưng Hòa, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0163,Ttcs Ô Tô Carone,,0939755311,"P2 50 Đường 3/2, Phường An Hòa, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0164,Pk Auto,,0862128139,"Dt 746 Tổ 2 Khu 4 Uyên Hưng, Thị Xã Tân Uyên, Bình Dương",Bình Dương,Nam,1
+DL0165,An Phát Auto,,0932167558,"36 Đinh Thị Thi, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0166,Yến Khoa Auto Rạch Giá,,0919827479,"D7 48-49 Tôn Đức Thắng, Phường Vĩnh Lạc, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0167,Đăng Khôi Auto,,0971320020,"100/2 Bùi Thị Xuân, Kp 18, Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0168,Ant Workshop.Vn,,0352473434,"63 Tên Lửa, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0169,Phi Yến Auto,,0966926061,"449 Cách Mạng Tháng 8, Phường Phú Cường, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0170,Dt Car Auto,,0343771577,"63 Tên Lửa, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0171,Cem Auto,,0914857968,"340/4 Ung Văn Khiêm, Phường 25, Quận Bình Thạnh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0172,A Auto,,0795817827,"351 QL13, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0173,Hoàng Thịnh Auto,,0986419139,"116 Dương Đình Hội, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0174,Cn Auto Carcare,,0932992686,"350 - 352 Hoàng Diệu, Phường Châu Phú B, Thành phố Châu Đốc, An Giang",An Giang,Nam,1
+DL0175,Trum Car Tân Phú,,0869812128,"2/11B Kênh 19/5, Phường Sơn Kỳ, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0176,Vincar Auto,Anh Cường,0845936868,"Số 20 - 22, Đường Số 6, KDC Hiệp Bình, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0177,Zkar Auto,Anh Lợi,0384123345,"277 Đường Số 9A KDC Trung Sơn, Xã Bình Chánh, Huyện Bình Chánh, TP.HCM",TP. Hồ Chí Minh,Nam,3
+DL0178,Dương Phụng Auto,,0907435444,"56 Mậu Thân, Phường Bình Hưng, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,2
+DL0179,Auto Style,,0933586579,"Lô M6 Đường Lâm Quang Ky, Phường Thạnh Mỹ Lợi, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0180,Hoàng Huy Auto 95,,0907535299,"Vòng Xoay Nguyễn Cồn Bình, Xã Trung An, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0181,Việt Nam Car Care Biên Hoà,,0971737453,"85 Trương Định, Phường Tân Mai, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0182,Br Auto Care Bà Rịa,Anh Quân,0949231537,"24 Thái Văn Lung, Phường Phước Nguyên, Vũng Tàu - Thành phố Bà Rịa, Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0183,Ô Tô Long Hải,,0918549202,"Ấp Bố Lá, Xã Phước Hòa, Huyện Phú Giáo, Bình Dương",Bình Dương,Nam,1
+DL0184,Oto Pro Long Biên,,0962057520,"166 Hồng Tiến, Phường Bồ Đề, Quận Long Biên, Hà Nội",Hà Nội,Bắc,1
+DL0185,K-Nguyễn Auto ( Đức Phát Auto),,0933838169,"512 Tân Kì Tân Quý, Phường Sơn Kỳ, Quận Tân Ơhú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0186,Hana Auto,,0934833062,"193 Lê Chi Dân, Phường Hiệp An, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0187,Việt Anh Auto Biên Hoà,,0944555286,"Kiot 12, 662 Xa Lộ Hà Nội, Khu Phố 3, Phường Tam Hòa, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0188,Linh Long Thành Auto,Anh Linh,0985879177,"Đường Lê Duẩn, Khu Cầu Xéo, Thị Trấn Long Thành, Huyện Long Thành, Đồng Nai",Đồng Nai,Nam,1
+DL0189,Việt Tiến Auto,,0973112979,"325/1 Trần Quang (Gần Vòng Xoay An Phú), Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0190,Thành Nguyễn Auto Biên Hoà,,0919623747,"540 QL1A, Phường Tân Hiệp, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0191,Gold Auto,,0856689191,"58 Trương Hán Siêu, Phường Lộc Hòa, Thành phố Nam Định, Nam Định",Nam Định,Bắc,1
+DL0192,Phoenix Auto Bình Tân,,0767578786,"296 Vành Đai Trong, Phường Bình Trị Đông, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0193,Đông Anh Auto Biên Hoà,,0975967989,"21 Trương Định, Phường Tân Mai, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0194,Nguyễn Hải Auto,,0933582192,"Số 19 Tổ 11 Kp Hòa Bình, Phường An Hòa, Thị Xã Trảng Bàng, Tây Ninh",Tây Ninh,Nam,1
+DL0195,Trần Sáng Auto,,0944442775,"29 Huỳnh Văn Lũy, Phường Phú Lợi, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0196,Đồ Chơi Ô Tô Phan Thiết,Anh Lâm,0943338779,"52 Đường 19/4, Phường Xuân An, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,1
+DL0197,Suzuki Autoparts,,0901273923,"40 Đường Số 28 KDC Hồng Phát, Phường An Bình, Quận Ninh Kiều, Cần Thơ",Cần Thơ,Nam,2
+DL0198,Hoàng Anh Auto An Giang,,0965004919,"Tổ 17, Ấp Giồng Cát, Xã Lương An Trà, Huyện Tri Tôn, An Giang",An Giang,Nam,1
+DL0199,Kc Work Shop,,0784957777,"206 Tam Bình, Phường Tam Bình, Thành phố Thủ Đưc, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0200,Sơn Lâm Auto Nha Trang,,0902134195,"Lô 13A, 12 Đường Số 13, Khu Đô Thị Hà Quang 1, Phường Phước Hải, Thành phố Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0201,Bro Auto,,0971069779,"Số 3 Đường 1A, KDC Trung Sơn, Xã Bình Chánh, Huyện Bình Chánh, Hồ Chí Minh Nhân Viên: Nguyễn Thanh H",TP. Hồ Chí Minh,Nam,4
+DL0202,Nghiệp Auto,,0965737676,"Tdtp Phường Nghĩa Phú, Thành phố Gia Nghĩa, Đắk Nông",Đắk Nông,Trung,1
+DL0203,Anh Chọn Tân Phú,,0907513365,"126 Nguyễn Hữu Dật, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0204,Ht Auto Detailing,,0862061455,"260 Quốc Lộ 1A, Kp12, Phường Hố Nai, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0205,Thanh Bình Auto Thủ Đức,,0932079229,"164 Phạm Văn Đồng, Phường Hiệp Bình Chánh, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0206,Ngọc Bảo Long Auto,,0906404040,"2-4 Đường Số 6, KDC Thái Dương, Phường 6, Thành phố Tân An, Long An",Long An,Nam,1
+DL0207,Thái Ngà Car Audio,,0333319669,"491 An Dương Vương, Phường An Lạc Â, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0208,Car Care Centre Định Quán,,0938447567,"Km104, Quốc Lộ 20, Xã Phú Ngọc, Huyện Định Quán, Đồng Nai",Đồng Nai,Nam,1
+DL0209,61 Auto,,0983964664,"353 Hồ Văn Mên, Kp Thạnh Bình, Phường An Thạnh, Thành phố Tân An, Bình Dương",Bình Dương,Nam,1
+DL0210,Auto Nguyễn,,0987058705,"312 Đường Liên Phường, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0211,Triplez Detailing,,0358264040,"23 Đường Hgs6, Đông Hòa, Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0212,Kt Auto Tân Phú,,0899968188,"53D Kênh Tân Hóa, Phường Tân Thới Hòa, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0213,Ktf Auto Center,,0988717952,"210 Nguyễn Công Trứ, Phường 8, Thành phố Đà Lạt, Lâm Đồng",Lâm Đồng,Trung,1
+DL0214,Nghĩa Ô Tô,,0981042929,"115 Trần Cung, Phường Cổ Nhuế 1, Quận Bắc Từ Liêm, Hà Nội",Hà Nội,Bắc,1
+DL0215,Shin Auto Bình Chánh,,0815358565,"13 Đường Số 1E, Xã Bình Hưng, Huyện Bình Chánh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0216,Auto Mix,Anh Giỏi,0961418833,"H68 Lê Thị Riêng, Phường Thới An, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0217,Sơn Thổ 28,,0899000028,"268 Phù Đổng, Thiên Vương, Phường 8, Thành phố Đà Lạt, Lâm Đồng",Lâm Đồng,Trung,2
+DL0218,Th Auto Car,,0911497621,"Ngã 3 Nhân Cơ, Xã Nhân Cơ, Huyện Đắk R'Lấp, Đắk Nông",Đắk Nông,Trung,1
+DL0219,Anh Quí Phụ Kiện,,0931272215,Quận 7,TP. Hồ Chí Minh,Nam,1
+DL0220,Keramic Đồng Nai Autospa,Anh Tú,0915242840,"90 Tổ 11, Khu Phố 12, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,3
+DL0221,3S Car Auto,,0387171717,"193 Đại Lộ Bình Dương, Phường Phú Thọ, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0222,Mạnh Tường Auto,,0355938542,"36 Đoàn Thị Điểm, Khu Phố Phú Cường, Phường An Lộc, Thị Xã Bình Long, Bình Phước",Bình Phước,Nam,1
+DL0223,49 Store,,0797784062,"55 Nguyễn Văn Trỗi, Thị Trấn Di Linh, Huyện Di Linh, Lâm Đồng",Lâm Đồng,Trung,1
+DL0224,Hoan Râu Auto,,0942383172,"363 Lâm Quang Ky, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0225,Hoàng Sơn Auto,A Sơn,0844772020,"08 Bùi Công Trừng, Xã Đông Thạnh, Huyện Hóc Môn, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0226,Phan Anh Car - Rửa Xe Gia Khoa,,0387555250,"Nguyễn Huệ, Khu Phố 4, Phường 2, Thị Xã Gò Công, Tiền Giang",Tiền Giang,Nam,1
+DL0227,Td Auto Thủ Đức,,0987372054,"78 Đường 18, Phường Hiệp Bình Chánh, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0228,Phan Anh Car - Quang Trung Auto,,0889283560,"846 Quang Trung, Phường 8, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0229,Anh Duy Auto Bà Rịa,,0932188396,"332 Hùng Vương, Phường Long Tâm, Thành phố Bà Rị, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0230,Ô Tô Rồng Việt,Chị Lan,0908050999,"Số 42A Đường 30/4, Phường 9, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0231,Anh Lâm Auto,,0938883519,"83/1 Võ Thị Phải, Phường Thới An, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0232,Huy Vũ,,0933306452,"193 Hồ Tùng Mậu, Phường 1, Thành phố Bảo Lộc, Lâm Đồng",Lâm Đồng,Trung,1
+DL0233,365 Quận 9,,0365931365,"330 Hoàng Hữu Nam, Kp Giãn Dân, Phường Long Thạnh Mỹ, TP Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0234,Gara Bảo Tín,,0907716833,"51 Đường 26/3, Phường Bình Hưng Hòa, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0235,Hào Quang Film Auto,,0901794112,"13C Trần Phú, Phường 4, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0236,Dcar Service Biên Hoà,,09444802268,"22 Xa Lộ Hà Nội, Kp2, Phường Long Bình, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0237,Trần Bình Auto Tiền Giang,,0932923314,"255 Nguyễn Thị Thập, Phường 5, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0238,A+ Car Spa Long Xuyên,,0398297899,"22 Thục Phán, Phường Bình Khánh, Thành phố Long Xuyên, An Giang",An Giang,Nam,1
+DL0239,Hiệp Nano Car Audio,,0968053239,"11 Nguyễn Chánh, Phường Tân Phú, Thành phố Đồng Xoaì, Bình Phước",Bình Phước,Nam,1
+DL0240,Tấn Phát Auto,Anh Tuấn,0934007743,"327 Trần Bình Trọng, Phường 4, Quận 5, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0241,Tân Thịnh Phát Quận 7,,0961679497,"460/4 Lê Văn Lương, Phường Tân Phong, Quận 7, HCM",TP. Hồ Chí Minh,Nam,1
+DL0242,Hicar Detailing Thủ Đức 3,,0336016264,"51 Đường B Kp Nhi Đồng 2, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,2
+DL0243,Mtk Auto,Anh Trường,0967973757,"D38, Khu Dân Cư Vietsing, Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,2
+DL0244,Hoàng An Auto,,0938150125,"76 Đường Lê Duẩn,Thành phố Cam Ranh, Khánh Hòa",Khánh Hòa,Trung,1
+DL0245,Ozica,,0345344445,"186 Xô Viết Nghệ Tỉnh, Phường Thắng Tam, Vũng Tàu,Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0246,Shin Auto KDC Trung Sơn,,0906957960,"13 Đường Số 1E, Xã Bình Hưng, Huyện Bình Chánh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0247,Auto Chaua Tân Phú,,0934487279,"57/14 Tô Hiệu, Phường Hiệp Tân, Quận Tân Phú, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0248,Cargo Thủ Đức,,0907781422,"19 QL13, Phường Vĩnh Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0249,Anh Thiên Phan Thiết,,0898333378,"269 Võ Chí Công, Phường Xuân An, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,1
+DL0250,Ap Car Care,,0904664085,"2 Lê Lư, Phường Phú Thọ Hòa, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0251,Mười Hùng Auto,Anh Mạnh,0908886777,"253B Nguyễn Văn Cừ, Phường Nguyễn Cư Trinh, Quận 1, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0252,H2 Auto - Pro Car Care,,0772233339,"98 Phạm Hùng, Xã Bình Hưng, Huyện Bình Chánh, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0253,Auto 98 Tân Phú,,0343771577,"3E Tô Hiệu, Phường Tân Thới Hòa, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0254,Ms Hương - Phụ Kiện Ô Tô,,0939604064,"88 Đường Số 21, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0255,Nova 4X4 Thủ Đức,,0352433456,"Số 1Nguyễn Thanh Sơn,Phường Thạnh Mỹ Lợi, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0256,Mp Auto,,0399981590,"517 Nguyễn Oanh, Phường 17, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0257,Tân Phú Auto,,0982480599,": 84 Chế Lan Viên, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0258,Thanh Luân Auto,,0986584679,"572 Phú Riềng Đõ, Phường Tân Xuân,Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0259,Hd Levelcar,,0844154444,"Hồ Biểu Chánh, Xã Long Hưng, Thị Xã Gò Công, Tiền Giang",Tiền Giang,Nam,1
+DL0260,Hoàng Duy Cà Mau,,0834261755,"26-28 Tạ An Khương K5, Phường 5, Thành phố Cà Mau",Cà Mau,Nam,1
+DL0261,Lcar Workshop,,0924022022,"437 Hồ Thị Hương, Phường Thanh Xuân, Thành phố Long Khánh, Đồng Nai",Đồng Nai,Nam,2
+DL0262,Auto 789 Nha Trang,,0778112211,"1123 Đường 23/10, Xã Vĩnh Hiệp, TP Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0263,Khuyến Detailing Long An,,0898916326,"65 Đường Số 5, Phường 6, Thành phố Tân An, Long An",Long An,Nam,1
+DL0264,Cty Tnhh Kt - Cn Cyc,,0975092775,"1/2 Thích Quảng Đức, Phường Phú Hòa. Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0265,Pon Bình Thuận,,0971796279,"Thôn Bình Liêm, Xã Phan Rí Thành, Huyện Bắc Bình, Bình Thuận",Bình Thuận,Trung,1
+DL0266,Thành Đạt Auto Tiền Giang,,0917977157,"Ấp Long Hoàng Gia, Xã Long Hưng, Thị Xã Gò Công, Tiền Giang",Tiền Giang,Nam,2
+DL0267,Đại Nguyên Auto.Vn,,0938876588,"185B Nguyễn Oanh, Phường 10, Gò Vấp, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0268,Thanh Bình Auto Gò Vấp,,0969474370,"642 Phạm Văn Chiêu, Phường 13, Gò Vấp, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0269,Like Auto Q9,,0937750045,"2 Đường 494, Phường Tăng Nhơ A, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0270,Car Care 68,,0329383555,"38/61 Đường Đht 11, Phường Đông Hưng Thuận, Quận 12, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0271,Ô Tô Miền Tây,,0918678415,"79A Quang Trung, Khu Vực 10, Phường Hưng Phú,Quận Cái Răng, Cần Thơ",Cần Thơ,Nam,2
+DL0272,2H Auto - Pro Car Care,,0987151439,"98 Phạm Hùng, Xã Bình Hưng, Huyện Bình Chánh, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0273,Ô Tô Tuấn Quận 5,,0908563172,"426-428 An Dương Vương, Phường 04, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0274,Diễm Auto Biên Hoà,,0918194104,"795 Xa Lộ Hà Nội, Phường Long Bình, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0275,Biên Hoà Car,,0913165501,"59 Quốc Lộ 1A, Phường Long Bình, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0276,Auto 95 Tiền Giang,,0988662096,"192 Nguyễn Công Bình, Xã Trung An,Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0277,Lv Auto Đồng Xoài,,0937010098,"68 Đặng Thai Mai, Phường Tân Phú, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0278,Trường Phát Auto Nhơn Trạch,,0966697877,"Tổ 9, Khu Phố Mỹ Khoan, Thị Trấn Hiệp Phước, Huyện Nhơn Trạch, Đồng Nai",Đồng Nai,Nam,2
+DL0279,Rửa Xe Lê Hưng,,0943147986,"37 Khu Cầu Xéo, Thị Trấn Long Thành, Huyện Long Thành, Đồng Nai",Đồng Nai,Nam,1
+DL0280,Khang Auto Tây Ninh,,0707997992,"510 Ấp 4, Xã Bầu Đồn, Huyện Gò Dầu, Tây Ninh",Tây Ninh,Nam,1
+DL0281,Thanh Bảo Auto Car,,0908625728,"903/6 Hoàng Trọng Mậu, Phường Tân Hưng, Quận 7, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0282,Nam Trung Auto Tây Ninh,,0979073807,"112 Hoàng Lê Kha Kp4, Phường 3, Thành phố Tây Ninh, Tây Ninh",Tây Ninh,Nam,1
+DL0283,Quốc Long Auto,,0908313929,"559 Phạm Ngọc Thạch, Phường Phú Mỹ, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0284,Ni Service Car,,0777927779,"Nhà Xe Trà Lan Viên Cam Ranh, Phường Cam Lộc, Thành phố Cam Ranh, Khánh Hòa",Khánh Hòa,Trung,1
+DL0285,Nguyễn Tịnh,,0858007968,,,,0
+DL0286,Nội Thất Ô Tô Việt,Anh Phong,0937294752,"142 Chu Văn An, Phường 26, Quận Bình Thạnh, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0287,Fast Auto,,0934283879,"332-334 Đỗ Pháp Thuận, Phường An Phú, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0288,Nguyên Auto Bình Định,,0968201278,"1235 Quang Trung, Phường Hoài Thanh Tây, Thị Xã Hoài Nhơn, Bình Định",Bình Định,Trung,1
+DL0289,Thái Liêm Auto Tân Phú,,0932079267,"30 Tô Hiệu, Phường Tân Thới Hòa, Tân Phú, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0290,Tuyết Thanh Auto Long Xuyên,,0907586624,"22A1 Phạm Cự Lượng . Phường Mỹ Phước, Thành phố Long Xuyên, An Giang",An Giang,Nam,2
+DL0291,Ken Sg Long Xuyên,,0768690919,"90 Nguyễn Văn Linh, Phường Mỹ Phước, Thành phố Long Xuyên, An Giang",An Giang,Nam,1
+DL0292,Ô Tô Hay Auto Long Xuyên,,0939907892,"82 Triệu Quang Phục, Phường Mỹ Phước, Thành phố Long Xuyên, An Giang",An Giang,Nam,2
+DL0293,Hoàng Đệ Auto Rạch Giá,,0948799113,"455 Lâm Quang Ký, Phường Vĩnh Lạc, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0294,Khoa Đăng Auto Rạch Giá,,0946098009,"602 Đường 3/2 Phường Vĩnh Lạc, Thành phố Rạch Giá, Kiên Giang",Kiên Giang,Nam,1
+DL0295,Minh Đức Auto,,0976176789,"K4 Bữu Long, Phường 5, Quận 10, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0296,69Auto.Vn Bạc Liêu,,0877006699,"48C/10 Võ Văn Kiệt, Phường 1, Thành phố Bạc Liêu, Bạc Liêu",Bạc Liêu,Nam,1
+DL0297,Đức Sĩ Auto,098113564,0988113564,"96/10 Đại Lộ Bình Dương. Lái Thêu, Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0298,Chương Auto Tân Phú,,0966176496,"26 Tô Hiệu, Phường Tân Thới Hòa, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0299,Tâm Biển Auto Vũng Tàu,,0908922553,"233 Thống Nhất Mới, Phường 8, Bà Rịa Vũng Tàu, Thành phố Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0300,Anh Thiên,,0909233002,,,,0
+DL0301,Đồ Chơi Xe Hơi Phúc Đà Lạt,Chị Thủy,0982825199,"201 Hai Bà Trưng, Phường 6, TP Đà Lạt. Lâm Đồng",Lâm Đồng,Trung,1
+DL0302,Đồ Chơi Xe Hơi Tiến Mạnh,,0907802879,"40A/1 Tổ 6 Kp3, Phường Tân Hiệp, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,2
+DL0303,Anh Hà,,0858558678,Quận 7 - Thành phố Hồ Chí Minh,TP. Hồ Chí Minh,Nam,1
+DL0304,Decal Bình Dương 2,,0798777668,"Dc17 Đường D22 KDC Việt Sin An Phú, Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0305,Auto S,,0398678501,"174A Tô Ngọc Vân, Kp7, Phường Thạnh Xuân, Quận 12, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0306,Á Âu Dĩ An,,0333408424,"218 N2 Kp Thống Nhất, Phường Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0307,Sóng Thần Car Audio,,0372277770,"1/52 Kp Bình Đức, Phường Bình Hòa, TP Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0308,Nam Phát Auto,,0932167558,"36 Đinh Thị Thi, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0309,94 Auto,,0399321812,"Tổ 3, Ấp 12, Minh Hưng, Xã Minh Hưng, Thị Xã Chơn Thành, Bình Phước",Bình Phước,Nam,3
+DL0310,Store Detailing.Vn Đồng Xoài,,0949787879,"81-83 Đặng Thai Mai, Phường Tân Phú, Thanh Phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0311,Gia Nguyễn Auto,,0909557013,"152A Nguyễn Thành Vĩnh, P Trung Mỹ Tây, Quận 12",TP. Hồ Chí Minh,Nam,1
+DL0312,Bảo Châu Auto Bình Dương,,0989626326,"570 Nguyễn Văn Thành, Phường Hòa Lợi, Tx Bến Cát, Bình Dương",Bình Dương,Nam,1
+DL0313,Thanh Hương Auto,,0986053939,"739 Phú Riềng Đỏ, Phường Tân Bình, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0314,Xe Hơi Vũng Tàu,,0703348559,"688 Trương Công Định, Phường Nguyễn An Ninh, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,2
+DL0315,Tiến Phát Auto Đồng Nai,,0907700609,"75A Xa Lộ Hà Nội, Phường Tam Hòa, Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0316,Hòa Bình Auto,,0988518648,"785 Tổ 1 Kp4, Phường Long Bình, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0317,Hùng Dũng Auto,,0822666368,"724B Ấp Ngũ Phúc, Xã Hố Nai 3, Huyện Trảng Bom, Đồng Nai",Đồng Nai,Nam,1
+DL0318,Hoàng Huy Auto Tiền Giang,,0907535299,"Vòng Xoay Nguyễn Công Bình, Xã Trung An, Thành phố Mỹ Tho, Tiền Giang",Tiền Giang,Nam,1
+DL0319,Thành Đạt Auto,,0931149929,"384 Song Hành, Phường Tân Hưng Thuận, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0320,Sài Gòn Auto,,0888770099,"199 Đường Số 5, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0321,Quân Car Bình Tân,,0827446666,"730/77 Hương Lộ 2, Phường Bình Trị Đông A, Quân Tân Bình, TP HCM",TP. Hồ Chí Minh,Nam,1
+DL0322,Ns Auto Tân Phú,,0916614749,"13 Lê Quang Chiểu, Phường Hiệp Tân, Quận Tân Phú, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0323,168 Detailing,,0359927897,"189 Ngô Quyền, Phường Lái Thiêu, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0324,365 Long An,,0908539727,"51 Long Bình Xã Long Hiệp, Huyện Bến Lức, Long An",Long An,Nam,1
+DL0325,Thanh Bình Auto Quận 7,,0988987598,"558 Huỳnh Tấn Phát, Phường Tân Phú, Quận 7, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0326,Ha Auto Tân Phú,,0367755917,"76/19/6 Nguyễn Sơn, Phường Phú Thọ Hòa, Quận Tân Phú, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0327,Gia Huy Auto,,0985205665,"4/480 Nguyễn Thị Minh Khai, Phường Thuận Giao, TP Thuận An, Bình Dương",Bình Dương,Nam,1
+DL0328,Pt Cartuning,,0363244630,"01 Khổng Tử, Phường Bình Thọ, Thành phố Thủ Đức. TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0329,Ak Car Care,,0971717479,"313E Tô Ký, Xã Tân Xuân, Huyện Hóc Môn, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0330,Quốc Vĩnh Car,,0967958632,"Koya, Thị Trấn Đinh Văn, Thị Trấn, Đinh Văn, Huyện Lâm Hà, Lâm Đồng",Lâm Đồng,Trung,1
+DL0331,Phạm Gia Auto,,0977508888,"287 Cách Mạng Tháng Tám, Phường Phước Hiệp, Vũng Tàu - Thành phố Bà Rịa, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,2
+DL0332,Thái Bình Auto Car,,0935893074,"Lô 6 Đường 268, Phường Phước Long A, Thành phố Thủ Đức, Thành phố Hồ Chí Minh",TP. Hồ Chí Minh,Nam,3
+DL0333,Quang Sơn Auto,,0969673731,"1687A Quốc Lộ 1A, Phường Tân Thới Hiệp, Quận 12, TP Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0334,Tuấn Sài Gòn,,0914667755,"255 Lê Thị Riêng, Phường Thới An, Quận 12, TP Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0335,Bích Phương Auto,,0931132631,"170 Vành Đai Tây, Phường An Khánh, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0336,Car Mall,,0967756556,"118 Đường 56 Phường Bình Turng Đông, TP Thủ Đức, TP Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0337,Việt Film Auto,,0973144148,"509 Nguyễn Tất Thành, Xã Bình Kiến, Thành phố Tuy Hòa, Phú Yên",Phú Yên,Trung,1
+DL0338,Tuấn Hưng Auto,,0356586388,"34/8A Đường Tân Thới Hiệp 13, Phường Tân Thới Hiệp, Quận 12, TP Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0339,Anh Vẹn Vũng Tàu,032-757-2614,,"Nguyễn Thị Minh Khai, P8, Bà Rịa - Vũng Tàu - Thành phố Vũng Tàu",Bà Rịa - Vũng Tàu,Nam,1
+DL0340,Trung Decal,,0978788202,"Thôn 4 Đỗ Như Trung, Xã Đắk Búk So, Huyện Tuy Đức, Đắk Nông",Đắk Nông,Trung,2
+DL0341,Ttcsx Sadec Car Spa,,0919092186,"Ttcsx Sadec Carspa Hùng Vương, Phường 1, TP Sa Đéc, Đồng Tháp",Đồng Tháp,Nam,1
+DL0342,Auto97,,0938953383,"9/1 Đường 22 Kp 4, Phường Hiệp Bình Chánh, TP Thủ Đức, TP HCM",TP. Hồ Chí Minh,Nam,1
+DL0343,Phượng Hoàng Auto,,0984172808,"05 Lê Thánh Tôn, Phường Lộc Thọ, Thành phố Nah Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0344,Anh Cường Bình Tân,,0764908177,"Bình Tân, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0345,Nt Ô Tô Lê Gia,Anh Hậu,0364516415,"Đường Lê A, Tổ 7 Ấp 1, Xã Bình Lộc, Thành phố Long Khánh, Đồng Nai.",Đồng Nai,Nam,1
+DL0346,Gara Ô Tô An Ân Quận 12,,0777783678,"65 Nguyễn Thị Nhuần, Phường An Phú Đông, Quận 12, Thành phố Hồ Chí Minh .",TP. Hồ Chí Minh,Nam,1
+DL0347,Garage Hoàng Châu,,0903991220,"20 Phạm Nhữ Tăng, Phường 4,Quận 8,Tp Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0348,Thiện Auto Quy Nhơn,,0905130139,"430 Tây Sơn, Phường Quang Trung, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0349,Tấn Phong Auto Bình Thuận,,0906585706,"78 Đường 19/04, Phường Xuân An, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,2
+DL0350,Nh Auto 4X4,,0389959979,"Số 8 Khu Phố 1A - Lê Thị Trung, Phường An Phú, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,3
+DL0351,Ba Cường Auto,,0909187079,"11 Đường Số 4 Khu Đô Thị Trung Tâm Hành Chính Dĩ An, Phường Dĩ An, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0352,Long Thành Phát,,0988076336,"268 Lê Duẩn, Thị Trấn Long Thành, Huyện Long Thành, Đồng Nai",Đồng Nai,Nam,1
+DL0353,Gara Bá Khánh Q9,,0938313551,"171 Đường D3, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0354,K Car Auto,,0828499688,"43/6 Vạn Hạnh, Phường 8, Thành phố Đà Lạt, Lâm Đồng",Lâm Đồng,Trung,1
+DL0355,D Car Auto,,0907177557,"991 Nguyễn Ảnh Thủ, Phường Tân Chánh Hiệp, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0356,Tâm Phú Hào,,0909674218,"500 Lê Đại Hành, Phường Mỹ Phú, Thành phố Cao Lãnh, Đồng Tháp",Đồng Tháp,Nam,1
+DL0357,Tú Trương,,0399971010,"25 Tân Chánh Hiệp 27, Phường Tân Chánh Hiệp, Quận 12",TP. Hồ Chí Minh,Nam,1
+DL0358,Nb Auto Biên Hoà,090001001,,"Đường Số 7, Kp7, Phường Thống Nhất, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0359,Anh Sỹ Vũng Tàu,,0963595510,"96 Da6 Khu Dân Cư Vietsing, Phường Thuận Giao, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,2
+DL0360,Lv Car Care Thuận An,,0963782979,"96 Da6 Khu Dân Cư Vietsing, Phường Thuận Giao, Thành phố Thuận An, Bình Dương",Bình Dương,Nam,2
+DL0361,Td Auto Spa,,0989703706,"11-13 Đường Số 2, KDC Thái Dương,Kp6, TP Tân An, Long An",Long An,Nam,1
+DL0362,Việt Đức Servige Hcm,,0979543911,"45A Song Hành, Xã Tân Xuân, Huyện Hóc Môn, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0363,Ba Phi Auto Vĩnh Long,Baphi,,"131 Nguyễn Huệ, Phường 2, Vĩnh Long, Phường 2, Thành phố Vĩnh Long, Vĩnh Long",Vĩnh Long,Nam,1
+DL0364,Dao Auto - Đồng Nai,Anh Đạo,0971666669,"164/5 Đồng Khởi, Phường Tân Hiệp, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0365,Công Ty Tnhh Tm Dv Vũ Khánh,,0932880680,"77. ĐưỜNg Số 2, Cư Xá Đài Ra Đa, Phường 13, Quận 6, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0366,Tươi Auto,,0903887170,"539 Đ. An Dương Vương, Phường 8, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0367,Auto379 - Thủ Đức,,0932111147,": 537/8 Nguyễn Duy Trinh, Phường Bình Trưng Đông, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0368,V7 Thẩm Mỹ Ô Tô,,0948779379,"245 Bà Triệu, Phường Thắng Lợi, Thành phố Kon Tum, Kon Tum",Kon Tum,Trung,1
+DL0369,Hiền Phong,,0902123044,"37 Trần Nhân Tôn, Phường 9, Quận 5, TP Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0370,3S Car Care Vĩnh Long,,0787884678,"42/9Y Khóm 2, Phường 3, TP Vĩnh Long, Phường 3, Thành phố Vĩnh Long, Vĩnh Long",Vĩnh Long,Nam,1
+DL0371,Nội Thất Ô Tô Thiện Nha Trang,,0971144567,"430 Tây Sơn, Phường Quang Trung, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,2
+DL0372,Dcar Auto,,0335745691,"199 Phạm Huy Thông, Phường 6, Quận Gò Vấp, TP.HCM",TP. Hồ Chí Minh,Nam,1
+DL0373,Phúc Đức Auto Ninh Hoà,,0396161486,"Đường 2/4, Phường Ninh Hiệp, Thị Xã Ninh Hòa, Khánh Hòa",Khánh Hòa,Trung,1
+DL0374,Store Detailing Chơn Thành,,0966618719,"Ql14 Ấp Hiếu Cảm, Phường Hưng Long, Thị Xã Chơn Thành, Bình Phước",Bình Phước,Nam,1
+DL0375,Tnn Auto Phú Yên,077427879,0777427879,"Số 10 Lý Thái Tổ, Phường 6, Thành phố Tuy Hòa, Phú Yên",Phú Yên,Trung,1
+DL0376,Thành Công Auto Care,,0396145209,"685 Nguyễn Thị Rành, Ấp Ngã Tư, Xã Nhuận Đức,Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0377,Auto Phát Đạt,,0327606060,"A41 Tổ 2 Khu Phước Hải, Huyện Long Thành, Đồng Nai.",Đồng Nai,Nam,1
+DL0378,Duy Tùng Auto Quy Nhơn,,0905316161,"185 Lê Lợi, Phường Trần Hưng Đạo, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0379,Thịnh An Auto,,0795590969,"Nguyễn Văn Linh, QL1A, Phường Bồng Sơn, Thị Xã Hoài Nhơn, Bình Định",Bình Định,Trung,1
+DL0380,Garage Autocare Ws,,0898666672,"41A, Đường 30/4, Phường 9, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0381,Rb5 Auto Quảng Ngãi,,0983228180,"374 Lê Lợi, Phường Nghĩa Lộ, Thành phố Quảng Ngãi, Quảng Ngãi",Quảng Ngãi,Trung,1
+DL0382,Lê Nguyễn Auto,,0947957988,"333 Lương Định Của, Phường An Phú, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0383,Minh Huy Auto Cao Lãnh,,0868446809,"121 Đường Phù Đổng Phường Mỹ Phú,, Thành phố Cao Lãnh, Đồng Tháp",Đồng Tháp,Nam,1
+DL0384,Rs Turbo Auto,,0901175795,"604 Phú Riềng Đỏ, Kp. Tân Trà,, Phường Tân Xuân, Thành phố Đồng Xoài, Bình Phước",Bình Phước,Nam,1
+DL0385,Hien M Auto,,0901678811,"479 Nguyễn Xiển, P. Long Thạnh Mỹ, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0386,Dsg Auto,,0392882369,"52 Gò Cát,, Phường Phú Hữu, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0387,D165 Detailing,,0934786165,"370 Nguyễn Văn Lượng, Phường 16, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0388,Na Auto,,0915213088,"664 Tô Ngọc Vân, Phường Tam Bình, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0389,Z755 Car Care,,0966080154,"2A Phan Văn Trị, Phường 10, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0390,Soda Auto,,0909930093,"74 Đường Độc Lập-Kp5, Phường Long Phước, Thị Xã Phước Long, Bình Phước",Bình Phước,Nam,1
+DL0391,Phcare.Vn Vũng Tàu,,0938836889,"185 Phạm Hồng Thái, Phường 7, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0392,Trường Giang Auto,,0931774457,"157 Nguyễn Văn Linh, Phường Long Thành Bắc,, Thị Xã Hòa Thành, Tây Ninh",Tây Ninh,Nam,1
+DL0393,Panther 4X4,,0937356989,"146 Đường B, Hiệp Bình Chánh,, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0394,Amq Auto Vũng Tàu,,0943568168,"464A Bình Giã, Phường Nguyễn An Ninh, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0395,Quang Tuấn Car Workshop,,0971684687,"106 Lương Văn Chánh, Phường 5, Thành phố Tuy Hòa, Phú Yên",Phú Yên,Trung,1
+DL0396,Đại Phát Auto,,0333691915,"151 Nơ Trang Long, P.12, Quận Bình Thạnh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0397,Auto 97,,0938953383,"9/1 Đường 22 Kp 4, Phường Hiệp Bình Chánh, TP Thủ Đức, TP HCM",TP. Hồ Chí Minh,Nam,1
+DL0398,Khánh Car,,0988717952,"106 Hùng Vương, Phường 11, Thành phố Đà Lạt, Lâm Đồng",Lâm Đồng,Trung,1
+DL0399,Man 4X4 Auto Biên Hoà,,0868649639,"121 Tân Định, Phường Tân Mai, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0400,Tý Đèn Gia Lai,,0983708968,"56 Lý Thái Tổ, Phường Diên Hồng, Thành phố Pleiku, Gia Lai",Gia Lai,Trung,1
+DL0401,Xe Đẹp Ninh Thuận,,0976873993,"Ql1A, Phường Phước Mỹ, Thành phố Phan Rang - Tháp Chàm, Ninh Thuận",Ninh Thuận,Trung,1
+DL0402,Anh Nam Biên Hoà,,0977958304,"C205, Tổ 16, Kp5, Phường Tân Hiệp, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0403,Hiếu Decal Long Thành,,,"500 Lê Duẫn, Thị Trấn Long Thành, Huyện Long Thành, Đồng Nai",Đồng Nai,Nam,1
+DL0404,Anh Tuấn Quận 6,,0917666589,"118 Đường Số 32, Phường 10, Quận 6, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0405,Ngọc Phát 68,,0913798799,"Số 62/82, Khóm 2, Phường 3, Thành phố Vĩnh Long, Tỉnh Vĩnh Long, Việt Nam",Vĩnh Long,Nam,1
+DL0406,Auto 360,,0914840479,"48 Đường Số 10, KDC Khang Điền, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0407,Tt Detailing Bà Rịa,,0382317410,"289 Đức Mỹ, Xã Suối Nghệ, Vũng Tàu - Huyện Châu Đức, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0408,Tô Gia Auto Long Khánh,,0932238835,"27 Hồ Thị Hương,, Thành phố Long Khánh, Đồng Nai",Đồng Nai,Nam,1
+DL0409,Vn Auto Car Vũng Tàu,,0359340903,"Vũng Tàu - Thị Xã Phú Mỹ, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0410,Ô Tô Lê Hào,,0907351766,"Đường Võ Nguyên Giáp, Phường Phú Thứ,, Quận Cái Răng, Cần Thơ",Cần Thơ,Nam,1
+DL0411,Hoàng Gia Auto Quận 7,,0902762494,"793/66 Trần Xuân Soạn, Phường Tân Hưng, Quận 7, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0412,Huy Auto,,0965102047,"Số 44 Đường Đ6, KDC Châu Thới, Phường Bình An, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0413,Duramax 604,,0908817604,"40 Bát Nàn, Phường Bình Trưng Tây, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0414,Dc Auto,Kiên,0856262393,"137 Lê Thị Hà ( Gần Điện Máy Xanh ), Thị Trấn Hóc Môn, Huyện Hóc Môn, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0415,Tín Phát Auto,,0902727108,"221-223 Nguyễn Thị Búp, Phường Tân Chánh Hiệp, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0416,Phụ Tùng Ô Tô Quang Tám,,02743773979,"375 Đại Lộ Bình Dương, Phường Chánh Nghĩa, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,2
+DL0417,365 Bến Tre,,0374222599,"493C Khu Phố 6, Phường Nguyễn Huệ, Phường Phú Khương, Thành phố Bến Tre, Bến Tre",Bến Tre,Nam,1
+DL0418,Mmk Auto,,0862985552,"552 Phạm Văn Chiêu, Phường 16, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0419,Lê Hiệp Ws Auto,,0359870891,"366/68 Phạm Hữu Lầu, Xã Phước Kiển, Huyện Nhà Bè, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0420,Auto Lh 379 Phan Thiết,,0916345154,"Thủ Khoa Huân, Phường Phú Thủy, Thành phố Phan Thiết, Bình Thuận",Bình Thuận,Trung,1
+DL0421,D-Zone Car Detailing,,0368653945,"Dạ 466 Kp6 Đường Bùi Ngọc Thu, Phường Tương Bình Hiệp, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0422,Store Detailing Cà Mau,,0813111116,"05-07-09 Đ. Lê Hoàng Thá, Khóm 8, Phường 5, Thành phố Cà Mau, Cà Mau",Cà Mau,Nam,1
+DL0423,Five Star Auto Bình Tân,,0979799083,"257 Vành Đai Trong, Phường Bình Trị Đông B, Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0424,Gara Dt Biên Hoà,,0888421239,"Chợ Bửu Long, Đường D3, Kp1, Phường Bửu Long, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0425,Quang Trung Auto,,0784868968,"846 Quang Trung, Phường 8, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0426,Trọng Wrap Detailing,,0926729929,"17 Nguyễn Thiện Thuật, Thị Trấn Liên Nghĩa, Huyện Đức Trọng, Lâm Đồng",Lâm Đồng,Trung,2
+DL0427,Minh Huy Car Care,,0832492266,"432 Đ. Nguyễn Xí,, Phường 13, Quận Bình Thạnh, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0428,Hoàng Thành,,0913718768,"351 An Dương Vương, Phường 03, Quận 5, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0429,Bt Auto Detailing - Trà Vinh,,0772262299,"80 Bạch Đằng, Phường 4, Thành phố Trà Vinh, Trà Vinh",Trà Vinh,Nam,1
+DL0430,Phong Độ Auto Detailing - Tây Ninh,,0912236772,"80 QL22B,, Phường Hiệp Tân, Thị Xã Hòa Thành, Tây Ninh",Tây Ninh,Nam,1
+DL0431,Ô Tô Bảo Huy - Tây Ninh,,0944228122,"01 Trường Chinh, Kp5, Phường 3, Thành phố Tây Ninh, Tây Ninh",Tây Ninh,Nam,1
+DL0432,Auto 98 Bình Tân,,0343771577,"62 Đ.Lô Tư, Phường Bình Hưng Hòa A, Quận Bình Tân, Hồ Chí Minh Nhân Vi",TP. Hồ Chí Minh,Nam,2
+DL0433,T97 Car,,0902397357,"309 Quốc Lộ 13, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0434,Thành Đạt Auto - Long An,,0976434479,"KDC Ấp 2, Xã Thạnh Hòa, Huyện Bến Lức, Long An",Long An,Nam,1
+DL0435,Trung Kiên Auto,,0766662122,"387 Tỉnh Lộ 8, Xã Phước Vĩnh An, Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0436,Hoàng Lộc 4X4 Cam Ranh,,0913202973,"440 Hùng Vương,, Thành phố Cam Ranh, Khánh Hòa",Khánh Hòa,Trung,1
+DL0437,Car 49 Auto,,0979061385,"250 Thôn 1, Xã Hòa Ninh, Huyện Di Linh, Lâm Đồng",Lâm Đồng,Trung,1
+DL0438,Dương Bảo Auto,,0888828738,"910 Huỳnh Văn Lũy, Phường Phú Mỹ, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0439,Hoàng Đệ,,,,,,0
+DL0440,Kim Thành Detailing,,0359354571,"134/D14-5A Bàu Bàng, Thị Trấn Lai Uyên, Huyện Bàu Bàng, Bình Dương",Bình Dương,Nam,1
+DL0441,Garage Nt Auto Quảng Nam,,0988502975,"31 Hùng Vương, Phường Hòa Thuận, Thành phố Tam Kỳ, Quảng Nam",Quảng Nam,Trung,1
+DL0442,Đồ Chơi Oto Năng Trận,,0905620088,"131 Chương Dương, Phường Nguyễn Văn Cừ, Thành phố Quy Nhơn, Bình Định",Bình Định,Trung,1
+DL0443,Tiến Dũng Auto,,0777766866,"46-48 Hà Huy Tập, Phường Tân Lợi, Thành phố Buôn Ma Thuột, Đắk Lắk",Đắk Lắk,Trung,1
+DL0444,Garage Cường Nguyễn,,0911066546,"41 Đường Số 9, Phường Linh Xuân, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0445,Anh Chung Bình Tân,,0342121821,", Quận Bình Tân, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0446,Mt Detailing 3,,0918186607,"Hẻm Số 2 Lê Đức Thọ Phường 07, Quận Gò Vấp,Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0447,Hợp Nguyên Gia Lai,,0913458889,"64 Hai Bà Trưng, Phường Yên Đỗ, Thành phố Pleiku, Gia Lai",Gia Lai,Trung,1
+DL0448,Si Auto,,0916666200,"Đường 659 Đường Đỗ Xuân Hợp, Phường Phước Long B, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0449,Báo Star Auto,,0372686789,"75 Quang Trung, Phường Nghĩa Tân, Thành phố Gia Nghĩa, Đắk Nông",Đắk Nông,Trung,1
+DL0450,Garage Quốc Toàn,,0889979179,"36 Nguyễn Bỉnh Khiêm, Phường Đa Kao, Quận 1, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0451,T&L Auto Tân Phú,,0332295295,"20/74 Đường Bờ Bao 1, Phường Sơn Kỳ, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0452,Ozicar,,0345344445,"186 Xô Viết Nghệ Tĩnh, Phường Thắng Tam, Vũng Tàu - Thành phố Vũng Tàu, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0453,Titi Auto Care Bình Thạnh,,0924712999,"175 Đ. Võ Nguyên Giáp, Phường Thảo Điền, Quận 2, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,2
+DL0454,Auto Lân,,0969414046,"277 (972) Quang Trung Tổ 7, Phường An Phú, Thị Xã An Khê, Gia Lai",Gia Lai,Trung,1
+DL0455,Trường Phát Auto,,0925566579,"969 Hùng Vương - Tt Chư Sê H.Chư Sê - T. Gia Lai,",Gia Lai,Trung,1
+DL0456,Dt Auto Thủ Đức,,0987372054,"78 Đường 18, Phường Hiệp Bình Chánh, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0457,Phạm Vinh Auto - Đồng Tháp,,0898025279,"646 Tân Việt Hoà, Phường 6, Thành phố Cao Lãnh, Đồng Tháp",Đồng Tháp,Nam,1
+DL0458,Auto 365 Bình Dương,,0961878353,"101 Đ. Trương Định, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0459,Hoàng Nam Auto Củ Chi,,0335558383,"18 Đường 122 Ấp 6A, Xã Tân Thạnh Đông, Huyện Củ Chi, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0460,Long Dũng Auto Spa Quãng Ngãi,,0886123476,"234 Lê Lợi, Phường Chánh Lộ, Thành phố Quảng Ngãi, Quảng Ngãi",Quảng Ngãi,Trung,1
+DL0461,Cartek Auto,,0901729730,"755 Quốc Lộ 13, Phường Hiệp Bình Phước, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0462,Thiên Kim Detailing Bạc Liêu,,0913036484,"194 Đường 23/8, Phường 8, Thành phố Bạc Liêu, Bạc Liêu",Bạc Liêu,Nam,1
+DL0463,Auto Duy Detailing Bạc Liêu,,0947407409,"131 Tôn Đức Thắng, Phường 1, Thành phố Bạc Liêu, Bạc Liêu",Bạc Liêu,Nam,1
+DL0464,Độ 81 Gia Lai,,,"178 Đường Lê Thánh Tôn, Iakring, Pleiku, Gia Lai",Gia Lai,Trung,1
+DL0465,Nội Thất Ô Tô Dĩ An,,0908877528,"57 Lê Hồng Phong, Phường Tân Đông Hiệp, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0466,Hải Âu Auto,,0966477779,Hải Âu Auto 317 Trường Chinh Pleiku,Gia Lai,Trung,1
+DL0467,Anh Tú Bà Rịa,,0399971010,"Hoa Mai Bà Rịa,, Vũng Tàu - Thành phố Bà Rịa, Bà Rịa",Bà Rịa - Vũng Tàu,Nam,1
+DL0468,365 Quận 6,,0817365365,"60 Vành Đai, Phường 10, Quận 6, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0469,Quang Trung Care,,0969966628,"20 Quang Trung, Phường Hiệp Phú, Quận 9, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0470,Auto 79,,0967614079,"Ql 20, Xã Hiệp Thạnh, Huyện Đức Trọng, Lâm Đồng",Lâm Đồng,Trung,1
+DL0471,Cọ Auto Bình Thuận,,0362048948,"Dt766, Xã Đức Hạnh, Huyện Đức Linh, Bình Thuận",Bình Thuận,Trung,1
+DL0472,Hp Auto Car,,0985923479,"1113 Phạm Văn Đồng, Phường Linh Tây, Thành phố Thủ Đức, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0473,Khang Ngô Auto Care,,0707077262,"Số 1, Đường Số 28, Phường 6, Thành phố Tân An, Long An",Long An,Nam,1
+DL0474,Anh Tịnh Michelin Biên Hoà,,0858007968,"146 Đồng Khởi, Phường Tân Hiệp, Thành phố Biên Hòa, Đồng Nai",Đồng Nai,Nam,1
+DL0475,H&T Auto,,0928377379,"27 Hồ Văn Cống, Phường Tương Bình Hiệp, Thành phố Thủ Dầu Một, Bình Dương",Bình Dương,Nam,1
+DL0476,Qk Auto Quảng Ngãi,,0979692252,"209 Phan Bội Châu, Phường Trần Phú, Thành phố Quảng Ngãi, Quảng Ngãi",Quảng Ngãi,Trung,1
+DL0477,Mp Auto Quận 7,,0974842154,"68 Đào Trí, Phường Phú Thuận, Quận 7, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0478,Anh Quốc,,0522605035,"Chung Cư Quân Đội, Phường 07, Quận Gò Vấp, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0479,Gara Oto Linh Chi,,0973745746,"08 Đường D4 Khu Phố Thống Nhất 1, Phường Dĩ An, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0480,Vũ Đạt Auto,,0899455177,"100 Ba Đình, Thắng Lợi, Kon Tum,,,",Kon Tum,Trung,1
+DL0481,Hicar Detailing Dĩ An 2,(Nam),0336016264,"212 Đường Gs1, Khu Phố Nhị Đồng 2, Phường Dĩ An, Thành phố Dĩ An, Bình Dương",Bình Dương,Nam,1
+DL0482,88 Auto,,0907714115,88 Nguyễn Thị Thảnh Xã Thới Tam Thôn Hóc Môn,TP. Hồ Chí Minh,Nam,1
+DL0483,98 Auto,,0939361636,"466 Lê Thị Riêng, Phường Thới An, Quận 12, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0484,Panda Auto Nha Trang,,0989523734,"Trà Lan Viên Nha Trang, Xã Vĩnh Thạnh, Thành phố Nha Trang, Khánh Hòa",Khánh Hòa,Trung,1
+DL0485,Auto 365 Bình Dương Thuận An,,0979988594,"2/31 A Đường Tỉnh 743C, Kp Bình Đức 1, Phường Bình Hòa, Thành phố Thuận An, Bình Dươn",Bình Dương,Nam,1
+DL0486,Cộng Auto,,0764884884,"58/86 Mậu Thân 2, Phường 3, Thành phố Vĩnh Long, Vĩnh Long",Vĩnh Long,Nam,1
+DL0487,Asb Car Tuning,,0357669099,"Cn Sài Gòn: Số 2/1 Hồng Hà,, Phường 02, Quận Tân Bình, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1
+DL0488,Takahashi Auto,,0986570809,"326 Tây Thạnh, Phường Tây Thạnh, Quận Tân Phú, Hồ Chí Minh",TP. Hồ Chí Minh,Nam,1

@@ -1,0 +1,6 @@
+{
+  "name": "LEDPRO DMS — Hệ thống Quản lý Đại lý & Phân phối",
+  "description": "Hệ thống CRM & Quản lý Phân phối (DMS) dành cho đại lý đèn tăng sáng ô tô LEDPRO — Công ty TNHH TM & DV Hưng Thịnh Car Accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
