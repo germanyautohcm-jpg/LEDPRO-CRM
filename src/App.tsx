@@ -11,7 +11,7 @@ import { ReportsView } from './components/ReportsView';
 import { StaffView } from './components/StaffView';
 import { LedproLogo, ToastContainer, type ToastItem } from './components/ui';
 import { SettingsView, WarrantyView } from './components/WarrantySettingsView';
-import { apiFetch, setAuthToken, type AuthUser } from './lib/api';
+import { apiFetch, setAuthToken, setUnauthorizedHandler, type AuthUser } from './lib/api';
 
 interface AppMeta {
   tiers: Array<{ id: number; name: string; discount_pct: number; credit_limit_vnd: number; payment_terms_days: number }>;
@@ -75,6 +75,15 @@ export default function App() {
       notifyToast('error', err instanceof Error ? err.message : 'Không tải được dữ liệu danh mục.');
     }
   }, [notifyToast]);
+
+  useEffect(() => {
+    setUnauthorizedHandler(() => {
+      setAuthToken(null);
+      setUser(null);
+      setMeta(null);
+    });
+    return () => setUnauthorizedHandler(null);
+  }, []);
 
   useEffect(() => {
     apiFetch<{ user: AuthUser }>('/api/auth/me')

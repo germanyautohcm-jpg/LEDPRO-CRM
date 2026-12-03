@@ -76,7 +76,12 @@ export function requireAuth(req: AuthedRequest, res: Response, next: NextFunctio
 
   const decoded = verifyToken(token);
   if (!decoded) {
-    res.status(401).json({ error: 'Phiên đăng nhập đã hết hạn hoặc không hợp lệ.' });
+    const missingVercelSecret = Boolean(process.env.VERCEL || process.env.VERCEL_ENV) && !process.env.JWT_SECRET;
+    res.status(401).json({
+      error: missingVercelSecret
+        ? 'Chưa cấu hình biến môi trường JWT_SECRET trên Vercel nên phiên đăng nhập không đồng bộ giữa các máy chủ. Vui lòng thêm JWT_SECRET trong Vercel Settings → Environment Variables và Redeploy.'
+        : 'Phiên đăng nhập đã hết hạn hoặc không hợp lệ.',
+    });
     return;
   }
 

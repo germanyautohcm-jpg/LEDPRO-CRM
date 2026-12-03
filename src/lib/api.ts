@@ -10,6 +10,7 @@ export interface AuthUser {
 }
 
 let inMemoryToken: string | null = null;
+let unauthorizedHandler: (() => void) | null = null;
 
 export function setAuthToken(token: string | null): void {
   inMemoryToken = token;
@@ -17,6 +18,10 @@ export function setAuthToken(token: string | null): void {
 
 export function getAuthToken(): string | null {
   return inMemoryToken;
+}
+
+export function setUnauthorizedHandler(handler: (() => void) | null): void {
+  unauthorizedHandler = handler;
 }
 
 export class ApiError extends Error {
@@ -55,6 +60,9 @@ export async function apiFetch<T = unknown>(path: string, options: RequestInit =
   }
 
   if (!res.ok) {
+    if (res.status === 401 && !path.startsWith('/api/auth/') && unauthorizedHandler) {
+      unauthorizedHandler();
+    }
     const errObj = (json && typeof json === 'object' ? json : {}) as { error?: string };
     throw new ApiError(errObj.error || `Lỗi máy chủ (${res.status})`, res.status, json);
   }
